@@ -19,7 +19,7 @@
   <a href='https://www.x.com/gustad3v/'>X</a>  • 
   <a href='https://www.linkedin.com/in/castrogusttavo/'>LinkedIn</a> • 
   <a href='mailto:castrogusttavo.dev@gmail.com'>E-mail</a> • 
-  <a href='https://castrogusttavo-dev.vercel.app/'>Site</a>
+  <a href='https://castrogusttavo.com.br'>Site</a>
 </p>
 
 ---
