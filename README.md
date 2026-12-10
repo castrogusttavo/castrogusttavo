@@ -6,7 +6,7 @@
 </div>
 
 <p align='center'>
-  <em>Mid-Level Backend Engineer · Tech Content Creator</em>
+  <em>Backend Engineer · Tech Content Creator</em>
 </p>
 
 <p align='center'>
